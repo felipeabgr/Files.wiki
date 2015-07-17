@@ -2,6 +2,8 @@ https://docs.oracle.com/javase/tutorial/uiswing/layout/visual.html
 
 http://www.cise.ufl.edu/~amyles/tutorials/tcpchat/
 
+http://stackoverflow.com/questions/15247752/gui-client-server-in-java
+
 import java.lang.*;
 import java.util.*;
 import java.io.*;
